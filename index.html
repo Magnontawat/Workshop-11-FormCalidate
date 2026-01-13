@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ValidateFormRegister</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form id="form" class="form">
+        <h2>แบบฟอร์มลงทะเบียน</h2>
+        <div class="form-control">
+          <label for="username">ชื่อผู้ใช้</label>
+          <input type="text" id="username" placeholder="input Your Username" />
+          <small>Error Message</small>
+        </div>
+        <div class="form-control" >
+          <label for="email">อีเมล</label>
+          <input type="text" id="email" placeholder="input Your Email" />
+          <small>Error Message</small>
+        </div>
+        <div class="form-control" >
+          <label for="password">รหัสผ่าน</label>
+          <input
+            type="password"
+            id="password1"
+            placeholder="input Your Password"
+          />
+          <small>Error Message</small>
+        </div>
+        <div class="form-control">
+          <label for="password">ยืนยันรหัสผ่าน</label>
+          <input
+            type="password"
+            id="password2"
+            placeholder="input Your Password"
+          />
+          <small>Error Message</small>
+        </div>
+        <button type="submit" id="button">ลงทะเบียน</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
